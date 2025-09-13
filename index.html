@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Wellness Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Wellness Monitor</h1>
+    <p>Track your mood and wellness daily 🌸</p>
+
+    <label for="mood">How are you feeling today?</label>
+    <select id="mood">
+      <option value="Happy">😊 Happy</option>
+      <option value="Sad">😔 Sad</option>
+      <option value="Stressed">😣 Stressed</option>
+      <option value="Excited">🤩 Excited</option>
+    </select>
+
+    <button onclick="saveMood()">Submit</button>
+
+    <h2>Your Mood History</h2>
+    <ul id="history"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
